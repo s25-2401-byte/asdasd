@@ -12,10 +12,10 @@ let youtubeFrame = null;
 
 // 작품 제목과 유튜브 영상 ID 연결
 const youtubeVideos = {
-  "급훈이 뭐라고": "n2JE23aiCVI",
-  "당신의 나이키 가방": "UOWIPabzdRM",
-  "자동차 광고": "OVl0lqqyt2o",
-  "떨리는 새학기": "xSLY7pdDw2Y"
+  "급훈이 뭐라고": "UOWIPabzdRM",
+  "당신의 나이키 가방": "OVl0lqqyt2o",
+  "자동차 광고": "xSLY7pdDw2Y",
+  "떨리는 새학기": "n2JE23aiCVI"
 };
 
 function removeYoutubeFrame() {
